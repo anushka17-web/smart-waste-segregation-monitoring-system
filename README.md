@@ -1,6 +1,6 @@
-**Smart Waste Segregation Monitoring System
-**
-**Overview**
+Smart Waste Segregation Monitoring System
+
+Overview
 
 Smart Waste Segregation Monitoring System is an IoT-enabled solution developed for Smart India Hackathon 2025 under the theme Clean & Green Technology.
 
@@ -8,8 +8,8 @@ The project aims to improve urban waste management by monitoring waste segregati
 
 The solution combines Embedded Systems, IoT, cloud integration concepts, computer vision concepts, and mobile application technologies to create a scalable and cost-effective waste management ecosystem.
 
-**Problem Statement
-**
+Problem Statement :
+
 Urban Local Bodies face significant challenges in monitoring whether waste is properly segregated into wet and dry categories before collection.
 
 Current waste collection systems rely heavily on manual inspection, resulting in:
@@ -34,8 +34,8 @@ Mixed waste is being disposed
 
 Based on the classification result, the system can generate notifications, rewards, penalties, and digital records for monitoring purposes.
 
-**Key Features
-**
+Key Features :
+ 
 QR-based society verification
 Wet and Dry waste classification
 Moisture-based waste detection
